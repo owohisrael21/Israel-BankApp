@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+vendor/
+.venv/
+env/
+
+# Build outputs
+dist/
+build/
+out/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Testing & coverage
+coverage/
+.nyc_output/
+*.lcov
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Package manager locks (optional — keep if you want reproducible installs)
+# package-lock.json
+# yarn.lock
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
